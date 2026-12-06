@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">School Diary</string>
+    <string name="widget_label">Schedule</string>
+    <string name="no_lessons">No lessons today</string>
+    <string name="now_screen">Now</string>
+    <string name="schedule_screen">Schedule</string>
+</resources>

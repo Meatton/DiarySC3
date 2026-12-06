@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_gray">#FFF5F5F7</color>
+    <color name="medium_gray">#FFE5E5EA</color>
+    <color name="dark_gray">#FF8E8E93</color>
+    <color name="text_color">#FF1C1C1E</color>
+    <color name="primary_blue">#FF007AFF</color>
+    <color name="primary_green">#FF34C759</color>
+    <color name="warning_orange">#FFFF9500</color>
+    <color name="red">#FFFF3B30</color>
+    <color name="separator_gray">#FFD2D2D7</color>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_background"
+    android:padding="12dp"
+    android:gravity="center_horizontal">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/tvDayName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Monday"
+        android:textColor="#8E8E93"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Current lesson info -->
+    <TextView
+        android:id="@+id/tvCurrentLesson"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Math"
+        android:textColor="#1C1C1E"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="2dp" />
+
+    <TextView
+        android:id="@+id/tvTimeRemaining"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="15:30"
+        android:textColor="#007AFF"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Next lesson -->
+    <TextView
+        android:id="@+id/tvNextLesson"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next: Physics @ 10:00"
+        android:textColor="#8E8E93"
+        android:textSize="12sp" />
+
+</LinearLayout>
